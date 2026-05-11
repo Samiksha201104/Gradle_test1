@@ -24,7 +24,7 @@ sh './gradlew test'
 stage('Run')
 {
 steps{
-sh './gradlew run'
+sh './gradlew hello'
 }
 }
 }
