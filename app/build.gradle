@@ -34,7 +34,7 @@ application {
     // Define the main class for the application.
     mainClass = 'org.example.App'
 }
-task name{
+task hello{
 doLast{
 println 'Samiksha.p 1BI23CS189'
 }}
